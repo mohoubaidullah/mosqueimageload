@@ -1,0 +1,25 @@
+<mvc:View controllerName="zmosqueimg.lm.controller.mosqueimages" xmlns:mvc="sap.ui.core.mvc" xmlns:html="http://www.w3.org/1999/xhtml"
+	displayBlock="true" xmlns="sap.m" xmlns:f="sap.ui.layout.form" xmlns:core="sap.ui.core" xmlns:u="sap.ui.unified">
+	<App id="idAppControl">
+		<pages>
+			<Page title="{i18n>title}">
+				<content>
+					<f:SimpleForm editable="true">
+									<Label text="Order ID"/>
+									<Input id="idOrder"/>
+									<Label text="Mosque Image"/>
+									<u:FileUploader id="idfileUploaderMos" width="100%" tooltip="Upload Mosque Image" style="Emphasized"
+										placeholder="Choose a file for Upload..."/>
+									<!--<Button id="idButtonVAT" width="100px" text="Upload file" press="handleUploadPressVat" />-->
+									<Label text="SKU Image"/>
+									<u:FileUploader id="idfileUploaderSKU" width="100%" tooltip="Upload SKU image" style="Emphasized"
+										placeholder="Choose a file for Upload..."/>
+									<!--<Button text="Upload File" width="100px" press=".handleUploadPressAgency" activeIcon="sap-icon://upload"/>-->
+									<Label></Label>
+									<Button text="Upload Files" width="100px" press="handleUploadFiles" activeIcon="sap-icon://upload"/>
+								</f:SimpleForm>
+				</content>
+			</Page>
+		</pages>
+	</App>
+</mvc:View>
